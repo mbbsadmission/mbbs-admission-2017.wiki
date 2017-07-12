@@ -1,0 +1,14 @@
+**MBBS Admission 2017 in the universities and institutions of India**
+
+**Admissions in MBBS Institutions/Universities of India**
+Everyone aspirant who is a career-conscious individual wants to excel his/her career and in order to turn this dream into a reality; he/she makes efforts to get an MBBS admission into a reputable institution or university in their hometown or a foreign country. Incidentally, among the wide range of most popular courses around, MBBS is undoubtedly a very popular degree which is followed by a lot of people it and has a range of institutions all over India. When it comes to admitting aspirants, these institutions typically accept or reject them depending on the level of merit they have. To be precise, students with marks below the mark often fail to start their academic year in a specific institution. However today things have changed; that means a student with low marks can also get admission legally despite being disqualified by an institution on his/her demerit basis. Thanks to the management quota in various institutions that exploit this power to get the student in getting admission. With the management quota in mind, you can get direct admission in MBBS and start your medical education in reputable MBBS colleges/universities in India.
+
+**Eligibility Criteria for [MBBS Admission 2017](http://www.mbbsadmission.co.in) in India:**
+•	When it comes to getting admission in MBBS courses in India, the rules and regulations are exclusively set by the Medical Council of India (MCI) only to be strictly abided by every college/university. 
+•	Any aspirant looking to seek admission in an MBBS course in India must have qualified the higher secondary examination at least with PCB 50% for General Category & 40% for Backward Category.
+•	Age: It is a must for the aspirant to have completed 17 years of age on or before 31st day of December at the time of admission. The maximum age limit is 25 Years for general category candidates and 30 years for SC/ST candidates.
+•	Students turning up in the qualifying exam can also apply.
+The MBBS degree is an extremely sought-after and lucrative career move and every interested candidate looking forward to achieving the goal makes his/her efforts to get enrolled in any of the reputable institutions/universities in India. 
+
+**MBBS Admission Group**
+The [MBBS Admission](http://www.mbbsadmission.co.in) Group ensures you to get what you have desired for in a fully legal way. The MBBS Management quota fees are directly paid to a selected college/university making the admission procedure aboveboard. The group has the noble aim to facilitate the dreams of the ambitious students with fewer marks and that all is done on a relevant fee of the service offered. The MBBS direct admission fees have not any connection with the group anyways. They are responsible for ensuring that the students get the admission without any hassle.
